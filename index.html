@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LatAm Product Hub</title>
+  <link rel="stylesheet" href="shared/styles.css" />
+</head>
+<body>
+  <div id="topnav"></div>
+
+  <main class="page">
+    <h1>LatAm Product Hub</h1>
+    <p>
+      Executive overview of the Product LATAM team's work: the most relevant status, counts, and
+      highlights from all 4 modules, in one place.
+    </p>
+
+    <div id="hub-overview" class="module-grid"></div>
+  </main>
+
+  <script type="module">
+    import { renderTopnav } from './shared/topnav.js';
+    import { renderHubOverview } from './shared/hub-summary.js';
+    renderTopnav({ mountId: 'topnav', rootPath: '', activeHref: 'index.html' });
+    renderHubOverview('hub-overview');
+  </script>
+</body>
+</html>

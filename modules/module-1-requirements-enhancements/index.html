@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 1 — Requirements / Enhancements</title>
+  <link rel="stylesheet" href="../../shared/styles.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="topnav"></div>
+
+  <main class="page">
+    <h1>Requirements / Enhancements</h1>
+    <p>
+      Capture, track, and manage customer requirements and product enhancements across their
+      entire lifecycle: from discovery to release.
+    </p>
+
+    <div class="toolbar">
+      <input id="filter-text" type="text" placeholder="Search by title, customer, or note..." />
+      <select id="filter-owner"></select>
+      <label class="toolbar__checkbox">
+        <input id="filter-active-only" type="checkbox" />
+        Active only (exclude Released)
+      </label>
+      <button id="add-card-btn" class="btn btn--primary">+ New Request</button>
+    </div>
+
+    <div id="board" class="kanban-board"></div>
+  </main>
+
+  <div id="modal-root"></div>
+
+  <script type="module">
+    import { renderTopnav } from '../../shared/topnav.js';
+    renderTopnav({ mountId: 'topnav', rootPath: '../../', activeHref: 'modules/module-1-requirements-enhancements/index.html' });
+  </script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
